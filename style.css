@@ -1,0 +1,134 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Tajawal", sans-serif;
+  background: #f0f4fb;
+  color: #1a1a1a;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.1);
+  padding: 30px 25px;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.form-card:hover {
+  box-shadow: 0 12px 36px rgb(0 0 0 / 0.15);
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-weight: 700;
+  color: #1e4bb8;
+  margin-bottom: 8px;
+  position: relative;
+  display: inline-block;
+}
+
+
+h1::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background-color: #ff8c00;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  text-align: right;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1.8px solid #ddd;
+  font-size: 15px;
+  margin-bottom: 18px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #1e4bb8;
+  outline: none;
+  box-shadow: 0 0 6px rgba(30, 75, 184, 0.3);
+}
+
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background-color: #1e4bb8;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #163a8c;
+}
+
+
+.alert {
+  display: none;
+  padding: 12px 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.alert.show {
+  display: block;
+}
+
+.error {
+  background-color: #ffe5e5;
+  color: #cc1f1f;
+  border: 1.5px solid #cc1f1f;
+}
+
+.success {
+  background-color: #e6f9f0;
+  color: #2b7a47;
+  border: 1.5px solid #2b7a47;
+}
